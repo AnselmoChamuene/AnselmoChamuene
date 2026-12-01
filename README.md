@@ -1,16 +1,29 @@
-## Hi there 👋
+### Olá, eu sou o Anselmo Paulino Maricano Chamuene 👋
 
-<!--
-**AnselmoChamuene/AnselmoChamuene** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+✝️ Membro da Igreja Missão de Serviço de Jesus Cristo em Angola
+⚡ Estudante do Curso de Física e Engenharia Informática
+📍 Lubango, Huíla, Angola
+🌱 Aprendendo HTML, CSS e GitHub
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Sobre mim
+
+Sou um jovem de Lubango que ama a Deus, ama a tecnologia e ama servir.
+Estou a aprender a montar circuitos elétricos e a criar sites. O meu sonho é usar o que aprendo para ajudar a minha igreja e a minha comunidade.
+
+> "Eu sou a luz do mundo; quem me segue não andará em trevas." - João 8:12
+
+### O que estou a aprender agora
+
+- 🔌 Eletricidade - Lei de Ohm: V = R x I
+- 💻 HTML e CSS - Criação de sites
+- 🛠️ GitHub - Guardar e publicar os meus projetos
+
+### Como me encontrar
+
+- 📍 Lubango, Huíla, Angola
+- ✝️ Igreja Missão de Serviço de Jesus Cristo/Senhora do MOnte
+
+---
+⭐ *Sem conexão com a Fonte, não há luz em nós. Nós somos o circuito. Deus é a Tensão.*
