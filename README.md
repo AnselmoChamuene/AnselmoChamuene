@@ -27,3 +27,7 @@ Estou a aprender a montar circuitos elétricos e a criar sites. O meu sonho é u
 
 ---
 ⭐ *Sem conexão com a Fonte, não há luz em nós. Nós somos o circuito. Deus é a Tensão.*
+### Conecta comigo
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Anselmo%20Chamuene-blue)](https://www.linkedin.com/in/anselmochamuene)
+[![GitHub](https://img.shields.io/badge/GitHub-AnselmoChamuene-black)](https://github.com/AnselmoChamuene)
